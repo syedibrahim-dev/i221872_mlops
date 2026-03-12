@@ -1,0 +1,8 @@
+logs/
+plugins/
+data/processed/
+__pycache__/
+*.pyc
+.env
+mlflow.db
+mlruns/
